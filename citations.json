@@ -1,7 +1,7 @@
 {
   "author": "Rajat Rohatgi",
   "scholar_id": "ElQU3_0AAAAJ",
-  "paper_count": 144,
+  "paper_count": 145,
   "papers": [
     {
       "id": "the-e3-ligase-rnf111-is-a-positive-nuclear-regulator-of-wnt-beta-catenin-signali",
@@ -13,10 +13,19 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ElQU3_0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ElQU3_0AAAAJ:WqliGbK-hY8C"
     },
     {
+      "id": "regulated-n-glycosylation-controls-chaperone-function-and-receptor-trafficking",
+      "title": "Regulated N-glycosylation controls chaperone function and receptor trafficking",
+      "authors": "M Ma, M Yamsek, R Jha, R Dubey, GV Pusapati, A Jen, E Shishkova, ...",
+      "publication": "GLYCOBIOLOGY 36 (11), 71-71, 2026",
+      "year": "2026",
+      "citations": 0,
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ElQU3_0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ElQU3_0AAAAJ:LjlpjdlvIbIC"
+    },
+    {
       "id": "fatty-acid-metabolism-controls-plasma-membrane-cholesterol-accessibility-via-atg",
       "title": "Fatty acid metabolism controls plasma membrane cholesterol accessibility via ATGL-dependent phospholipid remodeling",
       "authors": "KM Wijesinghe, C Kim, S Chen, EO Schad, E Takeshima, S Li, ...",
-      "publication": "Nature Communications, 2026",
+      "publication": "Nature communications, 2026",
       "year": "2026",
       "citations": 2,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ElQU3_0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ElQU3_0AAAAJ:eq2jaN3J8jMC"
@@ -27,7 +36,7 @@
       "authors": "M Padmanarayana, S Sakalas, P Sarkar, M Ma, ER Garvin, E Lee, ...",
       "publication": "Nature Genetics, 1-15, 2026",
       "year": "2026",
-      "citations": 3,
+      "citations": 4,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ElQU3_0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ElQU3_0AAAAJ:Y5dfb0dijaUC"
     },
     {
@@ -81,7 +90,7 @@
       "authors": "KM Wijesinghe, C Kim, EO Schad, S Li, S Chen, E Takeshima, ...",
       "publication": "bioRxiv, 2025",
       "year": "2025",
-      "citations": 2,
+      "citations": 3,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ElQU3_0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ElQU3_0AAAAJ:Mojj43d5GZwC"
     },
     {
@@ -108,7 +117,7 @@
       "authors": "CB Khandwala, P Sarkar, HB Schmidt, M Ma, GV Pusapati, F Lamoliatte, ...",
       "publication": "Science Advances 11 (8), eadu3194, 2025",
       "year": "2025",
-      "citations": 16,
+      "citations": 17,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ElQU3_0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ElQU3_0AAAAJ:B3FOqHPlNUQC"
     },
     {
@@ -171,7 +180,7 @@
       "authors": "ZT Spencer, VH Ng, H Benchabane, GS Siddiqui, D Duwadi, B Maines, ...",
       "publication": "Nature Communications 14 (1), 6174, 2023",
       "year": "2023",
-      "citations": 13,
+      "citations": 12,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ElQU3_0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ElQU3_0AAAAJ:sSrBHYA8nusC"
     },
     {
@@ -387,7 +396,7 @@
       "authors": "HB Schmidt, R Rohatgi",
       "publication": "Bio-protocol 10 (8), e3594-e3594, 2020",
       "year": "2020",
-      "citations": 6,
+      "citations": 7,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ElQU3_0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ElQU3_0AAAAJ:bFI3QPDXJZMC"
     },
     {
@@ -405,7 +414,7 @@
       "authors": "AE Conicella, GL Dignon, GH Zerze, HB Schmidt, AM D’Ordine, YC Kim, ...",
       "publication": "Proceedings of the National Academy of Sciences 117 (11), 5883-5894, 2020",
       "year": "2020",
-      "citations": 462,
+      "citations": 466,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ElQU3_0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ElQU3_0AAAAJ:SeFeTyx0c_EC"
     },
     {
@@ -486,7 +495,7 @@
       "authors": "JH Kong, C Siebold, R Rohatgi",
       "publication": "Development 146 (10), dev166892, 2019",
       "year": "2019",
-      "citations": 300,
+      "citations": 302,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ElQU3_0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ElQU3_0AAAAJ:HoB7MX3m0LUC"
     },
     {
@@ -594,7 +603,7 @@
       "authors": "GV Pusapati, JH Kong, BB Patel, A Krishnan, A Sagner, M Kinnebrew, ...",
       "publication": "Developmental cell 44 (1), 113-129. e8, 2018",
       "year": "2018",
-      "citations": 186,
+      "citations": 187,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ElQU3_0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ElQU3_0AAAAJ:GnPB-g6toBAC"
     },
     {
@@ -612,7 +621,7 @@
       "authors": "SC Phua, S Chiba, M Suzuki, E Su, EC Roberson, GV Pusapati, M Setou, ...",
       "publication": "Cell 168 (1), 264-279. e15, 2017",
       "year": "2017",
-      "citations": 432,
+      "citations": 434,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ElQU3_0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ElQU3_0AAAAJ:k_IJM867U9cC"
     },
     {
@@ -648,7 +657,7 @@
       "authors": "HB Schmidt, R Rohatgi",
       "publication": "Cell reports 16 (5), 1228-1236, 2016",
       "year": "2016",
-      "citations": 210,
+      "citations": 211,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ElQU3_0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ElQU3_0AAAAJ:r0BpntZqJG4C"
     },
     {
@@ -657,7 +666,7 @@
       "authors": "EFX Byrne, R Sircar, PS Miller, G Hedger, G Luchetti, S Nachtergaele, ...",
       "publication": "Nature 535 (7613), 517-522, 2016",
       "year": "2016",
-      "citations": 441,
+      "citations": 442,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ElQU3_0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ElQU3_0AAAAJ:j3f4tGmQtD8C"
     },
     {
@@ -702,7 +711,7 @@
       "authors": "JH Kong, L Yang, E Dessaud, K Chuang, DM Moore, R Rohatgi, J Briscoe, ...",
       "publication": "Developmental cell 33 (4), 373-387, 2015",
       "year": "2015",
-      "citations": 168,
+      "citations": 169,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ElQU3_0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ElQU3_0AAAAJ:hFOr9nPyWt4C"
     },
     {
@@ -756,7 +765,7 @@
       "authors": "S Mukhopadhyay, R Rohatgi",
       "publication": "Seminars in cell & developmental biology 33, 63-72, 2014",
       "year": "2014",
-      "citations": 178,
+      "citations": 179,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ElQU3_0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ElQU3_0AAAAJ:L8Ckcad2t8MC"
     },
     {
@@ -765,7 +774,7 @@
       "authors": "SR Montgomery, T Nargizyan, V Meliton, S Nachtergaele, R Rohatgi, ...",
       "publication": "Journal of Bone and Mineral Research 29 (8), 1872-1885, 2014",
       "year": "2014",
-      "citations": 84,
+      "citations": 85,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ElQU3_0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ElQU3_0AAAAJ:QIV2ME_5wuYC"
     },
     {
@@ -901,7 +910,7 @@
       "publication": "Nature chemical biology 8 (2), 211-220, 2012",
       "year": "2012",
       "citations": 356,
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ElQU3_0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ElQU3_0AAAAJ:ufrVoPGSRksC"
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ElQU3_0AAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=ElQU3_0AAAAJ:ufrVoPGSRksC"
     },
     {
       "id": "abstract-lb-238-regulation-of-signaling-pathways-by-endogenous-small-molecules",
@@ -1017,7 +1026,7 @@
       "authors": "R Rohatgi, L Milenkovic, MP Scott",
       "publication": "Science 317 (5836), 372-376, 2007",
       "year": "2007",
-      "citations": 1824,
+      "citations": 1825,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ElQU3_0AAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=ElQU3_0AAAAJ:9yKSN-GCB0IC"
     },
     {
@@ -1062,7 +1071,7 @@
       "authors": "S Eden, R Rohatgi, AV Podtelejnikov, M Mann, MW Kirschner",
       "publication": "Nature 418 (6899), 790-793, 2002",
       "year": "2002",
-      "citations": 1172,
+      "citations": 1173,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ElQU3_0AAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=ElQU3_0AAAAJ:u-x6o8ySG0sC"
     },
     {
@@ -1089,7 +1098,7 @@
       "authors": "HYH Ho, R Rohatgi, L Ma, MW Kirschner",
       "publication": "Proceedings of the National Academy of Sciences 98 (20), 11306-11311, 2001",
       "year": "2001",
-      "citations": 141,
+      "citations": 142,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ElQU3_0AAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=ElQU3_0AAAAJ:Tyk-4Ss8FVUC"
     },
     {
@@ -1256,9 +1265,9 @@
     },
     {
       "id": "visible-free-electron-laser-oscillator-constant-and-tapered-wiggler",
-      "title": "Visible free-electron-laser oscillator (constant and tapered wiggler)",
-      "authors": "JA Edighoffer, GR Neil, S Fornaca, HR Thompson Jr, TI Smith, ...",
-      "publication": "Appl. Phys. Lett.;(United States) 52 (19), 1988",
+      "title": "Visible free‐electron‐laser oscillator (constant and tapered wiggler)",
+      "authors": "JA Edighoffer, GR Neil, S Fornaca, HR Thompson, TI Smith, ...",
+      "publication": "Applied physics letters 52 (19), 1569-1570, 1988",
       "year": "1988",
       "citations": 20,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ElQU3_0AAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=ElQU3_0AAAAJ:XiVPGOgt02cC"
@@ -1300,5 +1309,5 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ElQU3_0AAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=ElQU3_0AAAAJ:4OULZ7Gr8RgC"
     }
   ],
-  "updated": "2026-11-30T20:07:05Z"
+  "updated": "2026-12-07T20:40:42Z"
 }
